@@ -1,0 +1,65 @@
+{
+  "A_low_temp0_pres1.5_4096": {
+    "ok": true,
+    "finish": "length",
+    "completion": 4096,
+    "reasoning_chars": 7518,
+    "content_chars": 0,
+    "passed": 0,
+    "parsed": null,
+    "wall_s": 62.01,
+    "content": "",
+    "reasoning_tail": "511,627,776,000 + 26,388,279,066,624? Let's compute: 1,099,511,627,776*24 = 1,099,511,627,776*20=21,990,232,555,520; *4=4,398,046,511,104; sum=26,388,279,066,624. Add =1,125,899,899,? Wait 1,099,511,627,776,000 + 26,388,279,066,624 = 1,125,899,906,842,624? Let's add: 1,099,511,627,776,000\n+   26,388,279,066,624\n=1,125,899,906,842,624. Yes 2^50 = 1,125,899,906,842,624 (19 digits? Count: 1 125 899 906 842 624 = 1+3+3+3+3=19). Known value often written 1125899906842624. Good.\nSquare to get 2^100. Need exact maybe large (31 digits). Let's square: 1,125,899,906,842,624^2. Could compute with big integer manually? Maybe use modular digit sum via known value. But need exact digit sum. We can compute using high precision manual or find known. Let's do carefully.\nAlternative: Use modular arithmetic to compute 2^100 mod powers of 10 to get digits? Sum digits requires all digits, not just mod 9. Could compute exact via repeated squaring with big integer. Need ensure no arithmetic mistakes.\n\nLet's compute 2^100 exactly. Known from memory: 2^100 = 1489766500000000000000000000000000000000000000000000? Let's check length. 2^100 should be about 1.4897665e30, so 31 digits (since log10 2^100 = 30.000"
+  },
+  "B_low_temp1_pres0_4096": {
+    "ok": true,
+    "finish": "length",
+    "completion": 4096,
+    "reasoning_chars": 7204,
+    "content_chars": 0,
+    "passed": 0,
+    "parsed": null,
+    "wall_s": 60.49,
+    "content": "",
+    "reasoning_tail": "), 2^30=1073741824 (10), 2^40=1099511627776 (13), 2^50=564890740465417005218124641432834480000000000? Actually 2^50 ~1.12589e15 (16 digits). 2^100 ~1.7694e29 (30 digits). Ah 100 digits? log10(2)=0.30103*100=30.103, so 31 digits? Wait 10^30 =1e30, 2^100 ~1.7694e29? Because 0.30103*100 =30.103, so about 10^30.103, so 31 digits. But known 2^100 is 100 digits? Let's recall: 2^10=1024 (4 digits), 2^20=1,048,576 (7), 2^30=10,737,418,24 (10), 2^40=10,995,116,277,76 (13), 2^50=56,489,074,046,541,700,521,812,464,143,283,448,000,000,000,000? Wait 2^50 ~1.12589e15 (16 digits). 2^100 = 17694055666990145864032125301948205536? That string length? Let's count. I may have omitted trailing zeros? Let's count known: 17694055666990145864032125301948205536 has 30 digits? Count: 1(1),7(2),6(3),9(4),4(5),0(6),5(7),5(8),6(9),6(10),6(11),9(12),9(13),0(14),1(15),4(16),5(17),8(18),6(19),4(20),0(21),3(22),2(23),1(24),2(25),5(26),3(27),0(28),1(29),9(30),4(31),8(32),2(33),0(34),5(35),5(36),3(37),6(38)? Wait string maybe 38? Let's write: 17694055666990145864032125301948205536. Count carefully:\n1 7 6 9 4 0 5 5 6 6 6 9 9 0 1 4 5 8 6 4 0 3 2 1 2 5 3 0 1 9 4 8 2 0 5 5 3 6\nCount: 1:1,2:7,3:6,4:9,5:4,6:0,7:5,8:5,9:6,"
+  },
+  "C_thinking_off_temp1_1024": {
+    "ok": true,
+    "finish": "stop",
+    "completion": 61,
+    "reasoning_chars": 0,
+    "content_chars": 72,
+    "passed": 1,
+    "parsed": {
+      "A": 467,
+      "B": 5,
+      "C": 237,
+      "D": 100,
+      "E": 6495,
+      "F": 89
+    },
+    "wall_s": 1.28,
+    "content": "{\n  \"A\": 467,\n  \"B\": 5,\n  \"C\": 237,\n  \"D\": 100,\n  \"E\": 6495,\n  \"F\": 89\n}",
+    "reasoning_tail": ""
+  },
+  "D_E_only_thinking_off": {
+    "ok": true,
+    "finish": "stop",
+    "completion": 3,
+    "content": "63",
+    "reasoning_chars": 0
+  },
+  "E_E_only_low_2048": {
+    "ok": true,
+    "finish": "length",
+    "completion": 2048,
+    "content": "",
+    "reasoning_chars": 4525,
+    "reasoning_tail": "or i=0..8. Then apply base 1000 carries.\n\nCompute products:\ng0=464\ng1=684\ng2=990\ng3=589\ng4=112\n\np0 = g0^2 = 464^2 = 215296.\nSplit into groups of 3: p0 group contribution: units group raw = 215, carry 529? Wait B=1000, p0=215296. For output groups i=0..8:\ni=0: p0 mod 1000 + carry_from_lower (none) = 215, carry floor(215296/1000)=215.\ni=1: p1 = g0*g1 + g1*g0? Wait convolution p_i = sum_{j=0..i} g_j g_{i-j}. For i=1: g0*g1 + g1*g0 = 2*464*684. Compute 464*684: 464*(700-16)=324800-7424=317376. *2=634752. Then add carry 215 -> 634967. Units group = 634, carry 634? floor(634967/1000)=634.\ni=2: p2 = g0^2 + 2*g0*g2 + g2^2? Wait j=0..2: g0*g2 + g1*g1 + g2*g0? Actually terms: g0*g2 (j=0,k=2), g1*g1, g2*g0. = 464*990 + 589^2 + 464*990. Compute 464*990=459360; twice=918720. 589^2=(600-11)^2=360000-132"
+  },
+  "_meta": {
+    "timestamp": "2026-12-21T12:55:07+07:00",
+    "model": "loyal-6gb",
+    "nonce": "2f6bdec9c266"
+  }
+}

@@ -1,0 +1,1 @@
+﻿exit=0 elapsed_s=16.58 output_file=live-launcher-nothink-clean.txt

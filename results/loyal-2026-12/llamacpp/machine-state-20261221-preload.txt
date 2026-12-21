@@ -1,0 +1,53 @@
+﻿timestamp: 2026-12-21 12:39:09 +07:00
+host: PDEBZ
+os: Microsoft Windows 11 Pro Education 10.0.26300 build 26300
+ram_total_mib: 130763.9
+ram_free_mib: 92327.9
+ram_used_mib: 38436.1
+commit_total_mib: 189891
+commit_free_mib: 134458.1
+commit_used_mib: 55432.9
+cpu: 13th Gen Intel(R) Core(TM) i9-13900K cores=24 logical=32
+dimm: Controller0-DIMMA1 32 GiB speed=4000 configured=4000 Corsair CMK64GX5M2B5200C40  
+dimm: Controller0-DIMMA2 32 GiB speed=4000 configured=4000 Corsair CMK64GX5M2B5200C40  
+dimm: Controller1-DIMMB1 32 GiB speed=4000 configured=4000 Corsair CMK64GX5M2B5200C40  
+dimm: Controller1-DIMMB2 32 GiB speed=4000 configured=4000 Corsair CMK64GX5M2B5200C40  
+display: USB Mobile Monitor Virtual Display driver=2.0.0.1 res=1920x1080@60
+display: Meta Virtual Monitor driver=11.1.45.729 res=x@
+display: Parsec Virtual Display Adapter driver=0.45.0.0 res=x@
+display: Intel(R) UHD Graphics 770 driver=32.0.101.7088 res=x@
+display: NVIDIA GeForce RTX 4090 driver=32.0.16.1692 res=1920x1080@60
+nvidia-smi: NVIDIA GeForce RTX 4090, 24564 MiB, 1032 MiB, 23107 MiB, 616.92, 31.72 W, 41, 19 %
+nvidia-smi compute apps:
+  9784, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe, [N/A]
+  2748, C:\Windows\explorer.exe, [N/A]
+  7592, C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe, [N/A]
+  17460, C:\Program Files\NVIDIA Corporation\NVIDIA app\CEF\NVIDIA Overlay.exe, [N/A]
+  16208, C:\Program Files\NVIDIA Corporation\NVIDIA app\CEF\NVIDIA Overlay.exe, [N/A]
+  22380, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe, [N/A]
+  38308, C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.55\msedgewebview2.exe, [N/A]
+  36804, C:\Windows\explorer.exe, [N/A]
+  8776, C:\Windows\System32\ApplicationFrameHost.exe, [N/A]
+  5420, C:\Windows\ImmersiveControlPanel\SystemSettings.exe, [N/A]
+  24692, C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.55\msedgewebview2.exe, [N/A]
+  3188, C:\Program Files\Docker\Docker\frontend\Docker Desktop.exe, [N/A]
+  44116, C:\Users\MSI\AppData\Local\AnthropicClaude\app-19.39161.4\claude.exe, [N/A]
+  42528, C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe, [N/A]
+  51680, C:\Windows\System32\ShellHost.exe, [N/A]
+  51064, C:\Users\MSI\AppData\Local\Programs\antigravity\Antigravity.exe, [N/A]
+  64440, C:\Users\MSI\AppData\Local\Programs\antigravity\Antigravity.exe, [N/A]
+  31356, C:\Program Files\WindowsApps\OpenAI.Codex_26.1215.5372.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe, [N/A]
+  59136, C:\Program Files\WindowsApps\OpenAI.Codex_26.1215.5372.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules\@oai\sky\bin\windows\swift\x64\codex-computer-use-swift.exe, [N/A]
+  37228, C:\Program Files\WindowsApps\9426MICRO-STARINTERNATION.MSICenter_2.0.77.0_x64__kzh8wxbdkxb8p\DCv2\DCv2.exe, [N/A]
+  35776, C:\Users\MSI\AppData\Local\Programs\@opencode-aidesktop\opencode-desktop.exe, [N/A]
+  8456, C:\Users\MSI\AppData\Local\Programs\QuickLook\QuickLook.exe, [N/A]
+  30984, C:\Users\MSI\AppData\Local\PowerToys\PowerToys.ColorPickerUI.exe, [N/A]
+  61004, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe, [N/A]
+  25856, C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.72\msedgewebview2.exe, [N/A]
+  39848, C:\Users\MSI\AppData\Local\PowerToys\PowerToys.PowerLauncher.exe, [N/A]
+  64648, C:\Program Files\WindowsApps\Microsoft.YourPhone_1.26112.114.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe, [N/A]
+  18228, C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2649.103.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe, [N/A]
+port_18096: free
+port_18097: free
+port_18098: free
+port_18099: free

@@ -1,0 +1,6 @@
+﻿launcher=.\loyal.ps1 ask -Variant medium
+model=llamacpp-loyal/loyal-6gb#medium
+elapsed_s=5.08
+exit=0
+--- output ---
+

@@ -1,0 +1,27 @@
+// Provider/model snippet added to C:\Users\MSI\.config\opencode\opencode.jsonc
+// on 2026-12-21 (backup: opencode.jsonc.bak-before-loyal-6gb-20261221).
+// Global default model was not changed (opencode-go/deepseek-v4.1-flash).
+"llamacpp-loyal": {
+  "name": "llama.cpp (patched) | LoyalAI Loyal 6GB (port 18096)",
+  "package": "@opencode/ai/providers/openai-compatible",
+  "settings": {
+    "baseURL": "http://127.0.0.1:18096/v1",
+    "apiKey": "local"
+  },
+  "models": {
+    "loyal-6gb": {
+      "modelID": "loyal-6gb",
+      "name": "Loyal 6GB | ternary 6.16 GB GGUF, 262K context, recommended sampling (presence_penalty 1.5; launcher :18096)",
+      "limit": { "context": 262144, "output": 32768 },
+      "capabilities": { "tools": true, "input": ["text"], "output": ["text"] },
+      "compatibility": { "reasoningField": "reasoning_content" },
+      "body": { "chat_template_kwargs": { "reasoning_effort": "xhigh" } },
+      "variants": [
+        { "id": "low",     "body": { "chat_template_kwargs": { "reasoning_effort": "low" } } },
+        { "id": "medium",  "body": { "chat_template_kwargs": { "reasoning_effort": "medium" } } },
+        { "id": "xhigh",   "body": { "chat_template_kwargs": { "reasoning_effort": "xhigh" } } },
+        { "id": "nothink", "body": { "chat_template_kwargs": { "enable_thinking": false } } }
+      ]
+    }
+  }
+}

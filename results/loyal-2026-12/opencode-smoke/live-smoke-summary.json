@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-21T13:12:29+07:00",
+  "provider": "llamacpp-loyal",
+  "base_url": "http://127.0.0.1:18096/v1",
+  "model_id": "loyal-6gb",
+  "global_default_model_unchanged": "opencode-go/deepseek-v4.1-flash",
+  "runs": {
+    "base_xhigh": {
+      "file": "live-base-xhigh.txt",
+      "oc_model": "llamacpp-loyal/loyal-6gb",
+      "elapsed_s": 17.04,
+      "exit": 0,
+      "observed_OK": true,
+      "note": "Raw transcript includes PowerShell NativeCommandError warning caused by opencode ANSI reset on stderr; exit=0 and final output OK."
+    },
+    "nothink": {
+      "file": "live-nothink.txt",
+      "oc_model": "llamacpp-loyal/loyal-6gb#nothink",
+      "elapsed_s": 13.41,
+      "exit": 0,
+      "observed_OK": true
+    },
+    "low": {
+      "file": "live-low.txt",
+      "oc_model": "llamacpp-loyal/loyal-6gb#low",
+      "elapsed_s": 12.59,
+      "exit": 0,
+      "observed_OK": true
+    },
+    "launcher_medium": {
+      "file": "live-launcher-medium.txt",
+      "oc_model": "llamacpp-loyal/loyal-6gb#medium",
+      "elapsed_s": 5.08,
+      "exit": 0,
+      "console_observed_OK": true,
+      "observed_OK_in_file": false,
+      "note": "OK was observed in the terminal during the run; raw pipeline file captured only header because Write-Host bypasses the pipeline. Later clean launcher run saved to live-launcher-nothink-clean.txt."
+    },
+    "launcher_nothink_clean": {
+      "file": "live-launcher-nothink-clean.txt",
+      "oc_model": "llamacpp-loyal/loyal-6gb#nothink",
+      "elapsed_s": 16.58,
+      "exit": 0,
+      "observed_OK": true
+    }
+  }
+}

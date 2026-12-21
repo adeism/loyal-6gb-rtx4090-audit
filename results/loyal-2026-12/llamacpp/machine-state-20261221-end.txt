@@ -1,0 +1,13 @@
+﻿timestamp: 2026-12-21 13:19:50 +07:00
+ram_total_mib: 130763.9
+ram_free_mib: 93263.7
+ram_used_mib: 37500.2
+commit_used_mib: 52770.2
+nvidia-smi: NVIDIA GeForce RTX 4090, 24564 MiB, 895 MiB, 23244 MiB, 616.92, 28.38 W, 41
+llama-server processes:
+  none
+port_18096: free
+port_18097: free
+port_18098: free
+port_18099: free
+notes: Loyal test servers stopped via launcher/stop_loyal.ps1; NemoChonk 256k-mtp server stopped earlier at 12:42; no engine running.

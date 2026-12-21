@@ -1,0 +1,13 @@
+﻿-- ggml commit:  1f1e6cb-dirty
+-- UI: shallow clone, prebuilt UI version: latest
+[41/75] Linking CXX static library vendor\cpp-httplib\cpp-httplib.lib
+-- UI: HF stamp matches 'ggml-org/llama-ui|latest', skipping HF fetch
+-- UI: assets unchanged, skipping embedding
+[65/73] Building CXX object tools\server\CMakeFiles\llama-server-impl.dir\server-http.cpp.obj
+[66/73] Building CXX object tools\server\CMakeFiles\llama-server-impl.dir\server.cpp.obj
+[67/73] Building CXX object tools\server\CMakeFiles\llama-server-impl.dir\server-models.cpp.obj
+[68/73] Building CXX object common\CMakeFiles\llama-common.dir\arg.cpp.obj
+[69/73] Linking CXX shared library bin\llama-common.dll
+[70/71] Linking CXX shared library bin\llama-server-impl.dll
+[71/71] Linking CXX executable bin\llama-server.exe
+build_exit=0

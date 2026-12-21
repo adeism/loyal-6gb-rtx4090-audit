@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-21T13:13:38+07:00",
+  "server": "loyal-6gb-ctx32768-f16",
+  "context": 32768,
+  "kv": "f16",
+  "prompt_tokens": 54,
+  "completion_tokens": 128,
+  "wall_s": 2.651,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 54,
+    "prompt_ms": 590.565,
+    "prompt_per_token_ms": 10.93638888888889,
+    "prompt_per_second": 91.43786035406771,
+    "predicted_n": 128,
+    "predicted_ms": 2055.337,
+    "predicted_per_token_ms": 16.18375590551181,
+    "predicted_per_second": 61.79035360138021
+  },
+  "vram_after": "9656 MiB, 14483 MiB",
+  "content_head": "# Benchmark nonce: f16ctx32k\n\n## Introduction to the Performance Gap\n\nThe modern storage stack is undergoing a fundamental re-engineering at the interface where data moves between memory, controllers, and persistent media. When comparing NVMe (Non-Volatile Memory Express) solid-state drives with spi",
+  "content_chars": 680,
+  "finish_reason": "length"
+}

@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-12-21T13:07:33+07:00",
+  "url": "http://127.0.0.1:18096",
+  "model": "loyal-6gb",
+  "engine_label": "llama.cpp-1f1e6cb-explicit-post-loyal-6gb-ctx262144-q8kv",
+  "tests": {
+    "tool_xhigh": {
+      "prompt": "Call the get_weather tool for Tokyo in celsius and the read_file tool for README.md. Use both tools; do not answer in plain text.",
+      "effort": "xhigh",
+      "max_tokens": 2048,
+      "ok": true,
+      "finish_reason": "tool_calls",
+      "completion_tokens": 245,
+      "wall_s": 4.51,
+      "passed": 2,
+      "of": 2,
+      "errors": [],
+      "tool_calls": [
+        {
+          "id": "5ZLyqTduzaTMgBed1bkufRPvGKAYKOSU",
+          "name": "get_weather",
+          "arguments_text": "{\"city\":\"Tokyo\",\"unit\":\"celsius\"}",
+          "arguments": {
+            "city": "Tokyo",
+            "unit": "celsius"
+          }
+        },
+        {
+          "id": "5EJelFkRkdfk2961n4LAiWEXhYYxp3oZ",
+          "name": "read_file",
+          "arguments_text": "{\"path\":\"README.md\"}",
+          "arguments": {
+            "path": "README.md"
+          }
+        }
+      ],
+      "content": "",
+      "reasoning_chars": 792,
+      "passed_gate": true
+    },
+    "five_problem_low_think": {
+      "prompt": "Benchmark nonce 4e9233645a50.\nSolve all five problems. Check your arithmetic before answering.\nA) How many integers n with 1 <= n <= 1000 are divisible by 3 or by 5, but not by both?\nB) What is the length of the longest strictly increasing subsequence of [3,1,4,1,5,9,2,6,5,3,5]?\nC) Find the smallest positive integer n such that n mod 7 = 3, n mod 11 = 5, and n mod 13 = 9.\nD) What is the sum of all integers n from 1 to 100 inclusive that have an odd number of positive divisors?\nF) How many ways are there to climb 10 stairs if each step is 1 or 2 stairs?\nReply with ONLY a JSON object: {\"A\": <int>, \"B\": <int>, \"C\": <int>, \"D\": <int>, \"F\": <int>}",
+      "nonce": "4e9233645a50",
+      "effort": "low",
+      "thinking_off": false,
+      "max_tokens": 4096,
+      "ok": true,
+      "finish_reason": "length",
+      "completion_tokens": 4096,
+      "wall_s": 61.981,
+      "reasoning_chars": 8154,
+      "content_chars": 0,
+      "passed": 0,
+      "of": 5,
+      "parsed_answer": null,
+      "expected": {
+        "A": 401,
+        "B": 4,
+        "C": 269,
+        "D": 385,
+        "F": 89
+      },
+      "content": "",
+      "reasoning_tail": "ution modulo 1001: 269+1001k. k=-1 gives -732 not positive; so smallest positive 269. Wait what about n ≡? We derived n≡38 mod77 from first two. Solutions: 38,115,192,269,... Need third condition modulo13. 38 mod13=12; 115 mod13=10? 13*8=104 rem11? Wait 115-104=11. I earlier said 115 mod13=11 not 9. 192-182=10. Next 269-260=9. Good.\n\nD: squares sum 385.\n\nF: 89.\n\nNeed final JSON only. Ensure no markdown? They requested Reply with ONLY a JSON object. So final should be raw JSON. No trailing? Fine."
+    },
+    "five_problem_nothink": {
+      "prompt": "Benchmark nonce 2f9dc45d4615.\nSolve all five problems. Check your arithmetic before answering.\nA) How many integers n with 1 <= n <= 1000 are divisible by 3 or by 5, but not by both?\nB) What is the length of the longest strictly increasing subsequence of [3,1,4,1,5,9,2,6,5,3,5]?\nC) Find the smallest positive integer n such that n mod 7 = 3, n mod 11 = 5, and n mod 13 = 9.\nD) What is the sum of all integers n from 1 to 100 inclusive that have an odd number of positive divisors?\nF) How many ways are there to climb 10 stairs if each step is 1 or 2 stairs?\nReply with ONLY a JSON object: {\"A\": <int>, \"B\": <int>, \"C\": <int>, \"D\": <int>, \"F\": <int>}",
+      "nonce": "2f9dc45d4615",
+      "effort": "low",
+      "thinking_off": true,
+      "max_tokens": 1024,
+      "ok": true,
+      "finish_reason": "length",
+      "completion_tokens": 1024,
+      "wall_s": 15.612,
+      "reasoning_chars": 0,
+      "content_chars": 2614,
+      "passed": 0,
+      "of": 5,
+      "parsed_answer": null,
+      "expected": {
+        "A": 401,
+        "B": 4,
+        "C": 269,
+        "D": 385,
+        "F": 89
+      },
+      "content": "We need answer user's request. Need solve five problems A-E? Actually labels A,B,C,D,F (missing E). Need output JSON only. Need check arithmetic. Let's analyze carefully.\n\nProblem A: How many integers n with 1 <= n <= 1000 divisible by 3 or 5, but not both? Inclusion-exclusion: multiples of 3 or 5 minus multiples of lcm(3,5)=15. floor(1000/3)=333, floor(1000/5)=200, floor(1000/15)=66. 333+200-66=467. Check: numbers divisible by 3 or 5 but not both = symmetric difference. Yes 467.\n\nB: Length of longest strictly increasing subsequence of [3,1,4,1,5,9,2,6,5,3,5]. Compute LIS. Sequence: indices 1..11 values 3,1,4,1,5,9,2,6,5,3,5. Strictly increasing (not equal). Standard DP. Let's compute:\nprefix longest ending at each:\n1: val3 ->1\n2: val1 ->1\n3: val4 -> max previous less than 4: prefix1? values before: [3,1]; max length ending with value <4 is 1 (from 3 or1) =>2.\n4: val1 ->1\n5: val5 -> previous less than 5: at 3 val4 len2 =>3.\n6: val9 -> max overall so far 3? actually max prefix up to 5 is 3, so ending 9 len4.\n7: val2 ->1\n8: val6 -> previous less than6: value5 len3 at pos5, maybe also pos? prefix up to7 max for <6 is 3 (pos5). So len4.\n9: val5 -> previous less than5: pos3 val4 len2, pos5? equal not allowed; pos1/2 val1 len1 =>2.\n10: val3 -> previous less than3: pos2 val1 len1 =>2.\n11: val5 -> previous less than5: max among positions <11 with value<5: pos9 val5 no, pos10 val3 len2, pos8 val6 no, pos7 2 len1, pos5 5 no, pos4 1 len1, pos3 4 len2 =>2. Wait ending at pos11 can be length 3? Need find increasing subsequence: 1(pos2),4(pos3),5(pos5) length3; then pos8 6 gives 1,4,5,6 length4; pos11 5 cannot after 6. Could 1(pos2),3? no. Maybe sequence [1,2,6]? But 2 before 6: positions 2=1,7=2,8=6 => length3. 1,4,9? length3. 1,5,9,6? 9 pos6 then 6 pos8 increasing? 1<5<9>6 no. Could [1,4,5,6] positions 2,3,5,8 =1,4,5,6 yes length4. Can we get length5? Need chain of 5 distinct increasing values from sequence in order. Values available: 1,2,3,4,5,6,9. Need subsequence strictly increasing with 5 elements. Try 1,2,3,4,5? positions 1=3? Let's see possible positions for increasing values in order:\n- 1 at pos2 or4; 2 at pos7 after any before; 3 at pos10 after pos7; 4 at pos? only pos3 before pos7, so cannot include 4 after 1/2. If choose 1(pos2),2(pos7),3(pos10) then no larger after (pos11=5, can go to5!) 1,2,3,5 length4. Need five: maybe 1,2,4? impossible because 4 before 2. 1,2,5,6,9? 5 pos5 or9/11; if 5 pos9 after 2 pos7, then 6 pos8 after 5 pos9 no; if 5 pos11 after 6 no. So no length5. Max4. B=4.\n\nC: Find smallest positive integer n such that n mod 7 =3, n mod 11=5, n mod13=9. CRT.",
+      "reasoning_tail": ""
+    }
+  }
+}

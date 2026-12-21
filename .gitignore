@@ -1,0 +1,23 @@
+# .gitignore - loyal-6gb-rtx4090-audit
+# Model files, the local llama.cpp build/workspace and runtime logs are
+# machine-specific or huge; they never belong in the repository.
+loyal-6gb-workspace/
+logs/
+*.gguf
+*.bin
+*.safetensors
+*.dll
+*.exe
+*.lib
+*.obj
+*.pdb
+*.log
+*.err
+*.pid
+__pycache__/
+*.pyc
+*.tmp
+Thumbs.db
+desktop.ini
+scripts/config.local.json
+config.local.json

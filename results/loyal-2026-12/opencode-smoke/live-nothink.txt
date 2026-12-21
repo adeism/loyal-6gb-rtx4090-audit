@@ -1,0 +1,15 @@
+﻿model=llamacpp-loyal/loyal-6gb#nothink
+started=2026-12-21T13:10:55
+elapsed_s=13.41
+exit=0
+--- output ---
+opencode.cmd : [0m
+At line:1 char:195
++ ...  $outText = & opencode run --standalone --auto -m $model "Reply with  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([0m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+> build ┬À loyal-6gb
+OK
+

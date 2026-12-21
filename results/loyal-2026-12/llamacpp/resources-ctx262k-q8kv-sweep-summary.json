@@ -1,0 +1,11 @@
+﻿{
+    "samples":  300,
+    "peak_gpu_used_mib":  17832,
+    "peak_llama_vram_mib":  16817.3,
+    "peak_proc_ws_mib":  15340.4,
+    "peak_proc_priv_mib":  27455.9,
+    "ram_total_mib":  130763.9,
+    "ram_min_avail_mib":  77993.7,
+    "ram_used_peak_mib":  52770.2,
+    "csv":  "D:\\Github\\loyal-6gb-rtx4090-audit\\results\\loyal-2026-12\\llamacpp\\resources-ctx262k-q8kv-sweep.csv"
+}

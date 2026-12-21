@@ -1,0 +1,47 @@
+﻿{
+    "timestamp":  "2026-12-21 12:42:22 +07:00",
+    "model":  {
+                  "license":  "Apache-2.0",
+                  "file":  "loyal-6gb.gguf",
+                  "base_model":  "Qwen/Qwen3.8-27B",
+                  "revision":  "5a1e0aadca6e25468146e0ef18e1f191102de693",
+                  "tensor_count":  851,
+                  "params":  "26.90B",
+                  "architecture":  "qwen35",
+                  "repo":  "LoyalAI/loyal-6gb",
+                  "full_attention_interval":  4,
+                  "embedding_length":  5120,
+                  "context_length":  262144,
+                  "bytes":  6163839520,
+                  "tensor_types":  {
+                                       "Q3_K":  1,
+                                       "Q2_K":  1,
+                                       "F32":  353,
+                                       "TQ1_0":  400,
+                                       "F16":  96
+                                   },
+                  "block_count":  65,
+                  "sha256":  "fd6c4ab8bad7bd626b70c14fe139818b2501c54ced96130672afc01aed8ec079"
+              },
+    "engine":  {
+                   "build":  "Release, MSVC 19.44.35216, CUDA 12.9 (nvcc 12.9.86), CMake 3.28.1, Ninja 1.13.1, GGML_CUDA=ON, CMAKE_CUDA_ARCHITECTURES=89, LLAMA_CURL=OFF, LLAMA_OPENSSL=OFF, GGML_NATIVE=ON",
+                   "binary_dir":  "D:\\Github\\loyal-6gb-rtx4090-audit\\loyal-6gb-workspace\\llama.cpp\\build\\bin",
+                   "base_commit":  "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+                   "base_commit_date":  "2026-11-30T23:50:42Z",
+                   "patched_diff_sha1":  "a1bef92bce3f0286843415cd942d5e23af78830f",
+                   "repo":  "ggml-org/llama.cpp",
+                   "targets":  "llama-server, llama-bench",
+                   "patch":  "upstream runtime/llama-cpp-explicit-post.patch",
+                   "patch_sha256":  "ca5c760cb0879a83279f9d0675892b1b8b9e0f7b62a736bb960a87f8784c39b6"
+               },
+    "machine":  {
+                    "gpu":  "NVIDIA GeForce RTX 4090 24,564 MiB (24563 MiB usable), driver 616.92",
+                    "cpu":  "13th Gen Intel Core i9-13900K 24C/32T",
+                    "ram":  "128 GiB (4x32 GiB Corsair CMK64GX5M2B5200C40, DDR5-5200 rated, running 4000 MT/s)",
+                    "os":  "Windows 11 Pro Education 10.0.26300",
+                    "display":  "RTX 4090 drives 1920x1080@60 + Intel UHD 770 present (idle VRAM ~1 GiB; machine state recorded per run)"
+                },
+    "final_build":  {
+                        "note":  "First build had LLAMA_OPENSSL=ON (linked miniconda libssl/libcrypto); rebuilt with -DLLAMA_OPENSSL=OFF for clean runtime dependency set."
+                    }
+}
